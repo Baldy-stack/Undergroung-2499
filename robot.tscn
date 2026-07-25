@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cquqpt5ojkkiw"]
+
+[node name="Robot" type="Node2D"]
+
+[node name="Head" type="Sprite2D" parent="."]
+
+[node name="Torso" type="Sprite2D" parent="."]
+
+[node name="Arm_L" type="Sprite2D" parent="."]
+
+[node name="Arm_R" type="Sprite2D" parent="."]
+
+[node name="Legs" type="Sprite2D" parent="."]
