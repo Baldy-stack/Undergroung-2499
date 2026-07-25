@@ -1,0 +1,13 @@
+# Cache di Godot 4
+.godot/
+
+# File di importazione temporanei
+*.import
+
+# File di build / esportazione
+build/
+bin/
+
+# File di sistema
+.DS_Store
+Thumbs.db
