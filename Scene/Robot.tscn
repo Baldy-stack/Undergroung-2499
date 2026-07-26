@@ -1,6 +1,9 @@
-[gd_scene format=3 uid="uid://cquqpt5ojkkiw"]
+[gd_scene load_steps=2 format=3 uid="uid://cquqpt5ojkkiw"]
+
+[ext_resource type="Script" uid="uid://ch23dgu4t3ws3" path="res://Scene/Robot.gd" id="1_3kxue"]
 
 [node name="Robot" type="Node2D"]
+script = ExtResource("1_3kxue")
 
 [node name="Head" type="Sprite2D" parent="."]
 

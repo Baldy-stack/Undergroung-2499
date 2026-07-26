@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3 uid="uid://cnefma34exrnu"]
+
+[ext_resource type="Script" uid="uid://jrraaafc4kvv" path="res://Script/CardData.gd" id="1_5y53a"]
+
+[resource]
+script = ExtResource("1_5y53a")
+card_name = "Punch"
+damage = 6
+description = "Deals 6 Damage"
+metadata/_custom_type_script = "uid://jrraaafc4kvv"

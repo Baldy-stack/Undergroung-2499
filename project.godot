@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="Undergroung-2499"
+run/main_scene="uid://cquqpt5ojkkiw"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
 [dotnet]
 
 project/assembly_name="Undergroung-2499"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://assets/localization/DescrizioneCarta.en.translation", "res://assets/localization/DescrizioneCarta.it.translation", "res://assets/localization/DescrizioneCarta.ja.translation")
