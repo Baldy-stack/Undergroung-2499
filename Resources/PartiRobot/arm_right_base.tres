@@ -1,14 +1,13 @@
 [gd_resource type="Resource" script_class="PartData" load_steps=5 format=3 uid="uid://dicowoxygljfl"]
 
-[ext_resource type="Script" uid="uid://jrraaafc4kvv" path="res://Script/CardData.gd" id="1_7k2o3"]
-[ext_resource type="Resource" uid="uid://cnefma34exrnu" path="res://Resources/Carte/carta_attacco_base.tres" id="2_32kqt"]
-[ext_resource type="Script" uid="uid://byy4jacjf1xo1" path="res://Script/PartData.gd" id="2_mlwa3"]
-[ext_resource type="Texture2D" uid="uid://dncn6rychyjwu" path="res://Resources/PartiRobot/output-onlinepngtools.png" id="4_dy1y0"]
+[ext_resource type="Script" uid="uid://jrraaafc4kvv" path="res://script/cards/CardData.gd" id="1_7k2o3"]
+[ext_resource type="Resource" uid="uid://cnefma34exrnu" path="res://resources/Carte/carta_attacco_base.tres" id="2_32kqt"]
+[ext_resource type="Script" uid="uid://byy4jacjf1xo1" path="res://script/robot/PartData.gd" id="2_mlwa3"]
+[ext_resource type="ArrayMesh" uid="uid://cjoo76ybjbh1c" path="res://assets_3D/robots/Heads/head_mesh_test.mesh" id="3_ckd3x"]
 
 [resource]
 script = ExtResource("2_mlwa3")
 part_name = "Gold Arm"
-slot = 3
-texture = ExtResource("4_dy1y0")
+mesh_model = ExtResource("3_ckd3x")
 cards_provided = Array[ExtResource("1_7k2o3")]([ExtResource("2_32kqt")])
 metadata/_custom_type_script = "uid://byy4jacjf1xo1"

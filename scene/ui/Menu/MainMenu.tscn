@@ -1,0 +1,55 @@
+[gd_scene load_steps=5 format=3 uid="uid://6767abwbhmmj"]
+
+[ext_resource type="Script" uid="uid://dc65ufmmginy4" path="res://script/ui/main_menu.gd" id="1_w42c6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w42c6"]
+bg_color = Color(0.38701156, 0.6252343, 0.67276883, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cfi7l"]
+bg_color = Color(0.14117648, 0.13725491, 0.13333334, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39798647, 0.87249535, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="Theme" id="Theme_y2euj"]
+Button/styles/hover = SubResource("StyleBoxFlat_w42c6")
+Button/styles/normal = SubResource("StyleBoxFlat_cfi7l")
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_y2euj")
+script = ExtResource("1_w42c6")
+
+[node name="MenuContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="PlayButton" type="Button" parent="MenuContainer"]
+layout_mode = 2
+text = "UI_PLAY"
+
+[node name="SettingsButton" type="Button" parent="MenuContainer"]
+layout_mode = 2
+text = "UI_SETTINGS"
+
+[node name="QuitButton" type="Button" parent="MenuContainer"]
+layout_mode = 2
+text = "UI_QUIT"

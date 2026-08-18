@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://cquqpt5ojkkiw"]
+
+[ext_resource type="Script" uid="uid://ch23dgu4t3ws3" path="res://script/robot/Robot.gd" id="1_3kxue"]
+
+[node name="Robot" type="Node3D"]
+script = ExtResource("1_3kxue")
+
+[node name="Head" type="MeshInstance3D" parent="."]
+
+[node name="Torso" type="MeshInstance3D" parent="."]
+
+[node name="Arm_L" type="MeshInstance3D" parent="."]
+
+[node name="Arm_R" type="MeshInstance3D" parent="."]
+
+[node name="Legs" type="MeshInstance3D" parent="."]

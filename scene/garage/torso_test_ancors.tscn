@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dltjh701lenqu"]
+
+[ext_resource type="PackedScene" uid="uid://b56runp8eus8v" path="res://assets_3D/robots/Chest/Torso_test_ancors.glb" id="1_8els2"]
+
+[node name="Torso_test_ancors" instance=ExtResource("1_8els2")]

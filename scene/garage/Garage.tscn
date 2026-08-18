@@ -1,0 +1,56 @@
+[gd_scene load_steps=12 format=3 uid="uid://fi22javmi0q4"]
+
+[ext_resource type="PackedScene" uid="uid://cquqpt5ojkkiw" path="res://scene/garage/Robot.tscn" id="1_gwc5x"]
+[ext_resource type="Script" uid="uid://c2cu546bgm2v2" path="res://script/Garage/Garage.gd" id="1_pmv8c"]
+[ext_resource type="Script" uid="uid://coy0h14bnjj2d" path="res://script/ui/shelves.gd" id="2_1qeky"]
+[ext_resource type="Script" uid="uid://byy4jacjf1xo1" path="res://script/robot/PartData.gd" id="4_0vxun"]
+[ext_resource type="PackedScene" uid="uid://dgnbrof11iopw" path="res://scene/garage/shelves_item.tscn" id="4_3oddj"]
+[ext_resource type="Script" uid="uid://ow1bxtsyj7ts" path="res://script/Garage/drop_zone.gd" id="4_6fum6"]
+[ext_resource type="Resource" uid="uid://cwlw7cypwhl1o" path="res://resources/PartiRobot/head_test_FirstModel.tres" id="5_jx7lc"]
+[ext_resource type="Resource" uid="uid://dicowoxygljfl" path="res://resources/PartiRobot/arm_right_base.tres" id="6_i0e56"]
+[ext_resource type="Script" uid="uid://boiscs41wdbio" path="res://script/robot_pivot.gd" id="7_i0e56"]
+[ext_resource type="PackedScene" uid="uid://b56runp8eus8v" path="res://assets_3D/robots/Chest/Torso_test_ancors.glb" id="9_jx7lc"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_jx7lc"]
+
+[node name="Garage" type="Node3D"]
+script = ExtResource("1_pmv8c")
+
+[node name="GarageRoom" type="Node3D" parent="."]
+
+[node name="Shelves" type="Node3D" parent="GarageRoom"]
+script = ExtResource("2_1qeky")
+shelf_item_scene = ExtResource("4_3oddj")
+all_parts = Array[ExtResource("4_0vxun")]([ExtResource("5_jx7lc"), ExtResource("6_i0e56"), ExtResource("6_i0e56"), ExtResource("6_i0e56"), ExtResource("5_jx7lc")])
+max_columns = 3
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.88686574, 0.1984565, -0.417234, 0, 0.9030506, 0.42953414, 0.46202722, -0.3809391, 0.80088466, -8.012013, 8.811656, 10.727012)
+light_energy = 2.34
+shadow_enabled = true
+sky_mode = 1
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.9926331, 0, -0.12115907, 0.02269048, 0.9823069, 0.1858988, 0.11901538, -0.18727845, 0.97507036, 0, 4.1448035, 8.997163)
+current = true
+
+[node name="RobotPivot" type="Node3D" parent="." node_paths=PackedStringArray("camera")]
+transform = Transform3D(0.99399346, 0, 0.109439395, 0, 1, 0, -0.109439395, 0, 0.99399346, -6.196434, 2.6913028, 0.16504765)
+script = ExtResource("7_i0e56")
+camera = NodePath("../Camera3D")
+
+[node name="Robot" parent="RobotPivot" instance=ExtResource("1_gwc5x")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RobotPivot/Robot"]
+
+[node name="DropZone" type="Node3D" parent="RobotPivot/Robot"]
+
+[node name="HeadDropZone" type="Area3D" parent="RobotPivot/Robot/DropZone"]
+script = ExtResource("4_6fum6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RobotPivot/Robot/DropZone/HeadDropZone"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007777691, 2.0826743, -0.09242678)
+shape = SubResource("SphereShape3D_jx7lc")
+
+[node name="Torso_test_ancors" parent="RobotPivot/Robot" instance=ExtResource("9_jx7lc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0570025, 0)

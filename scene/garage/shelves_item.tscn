@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dgnbrof11iopw"]
+
+[ext_resource type="Script" uid="uid://ct3taiqsc0bo2" path="res://script/Garage/DraggablePart3D.gd" id="1_a23iv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a23iv"]
+
+[node name="ShelvesItem" type="StaticBody3D"]
+input_capture_on_drag = true
+script = ExtResource("1_a23iv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_a23iv")
+debug_color = Color(0.28789467, 0.6182312, 0.36132044, 0.41960785)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]

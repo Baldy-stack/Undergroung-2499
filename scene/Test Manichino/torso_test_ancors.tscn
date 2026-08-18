@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://g0rmgw0c28tu"]
+
+[node name="Torso_test_ancors"]
+
+[node name="A_head" parent="." index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2033272, 0)

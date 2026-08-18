@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Undergroung-2499"
-run/main_scene="uid://cquqpt5ojkkiw"
+run/main_scene="uid://6767abwbhmmj"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -22,3 +22,7 @@ project/assembly_name="Undergroung-2499"
 [internationalization]
 
 locale/translations=PackedStringArray("res://assets/localization/DescrizioneCarta.en.translation", "res://assets/localization/DescrizioneCarta.it.translation", "res://assets/localization/DescrizioneCarta.ja.translation")
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0

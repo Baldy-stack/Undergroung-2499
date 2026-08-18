@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PartData" load_steps=4 format=3 uid="uid://cwlw7cypwhl1o"]
+
+[ext_resource type="Script" uid="uid://jrraaafc4kvv" path="res://script/cards/CardData.gd" id="1_wrqrv"]
+[ext_resource type="Script" uid="uid://byy4jacjf1xo1" path="res://script/robot/PartData.gd" id="2_ks4ek"]
+[ext_resource type="ArrayMesh" uid="uid://cjoo76ybjbh1c" path="res://assets_3D/robots/Heads/head_mesh_test.mesh" id="2_ricxk"]
+
+[resource]
+script = ExtResource("2_ks4ek")
+mesh_model = ExtResource("2_ricxk")
+metadata/_custom_type_script = "uid://byy4jacjf1xo1"
